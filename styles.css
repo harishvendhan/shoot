@@ -1,0 +1,9 @@
+
+*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Segoe UI,Roboto,Arial;}
+body{background:linear-gradient(#081428,#021427);color:#fff;display:flex;align-items:center;justify-content:center;height:100vh}
+#game-wrap{position:relative;width:800px}
+canvas{width:100%;height:auto;background:linear-gradient(#052,#012);display:block;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,0.6)}
+#hud{position:absolute;left:12px;top:12px;display:flex;gap:10px}
+#hud div{background:rgba(0,0,0,0.45);padding:6px 10px;border-radius:8px}
+#controls{position:absolute;right:12px;top:12px;display:flex;gap:8px}
+button{padding:6px 10px;border-radius:8px;border:none;background:#ffcc00;color:#000;cursor:pointer}
